@@ -1,0 +1,10 @@
+# Large data files
+data/
+*.tar.gz
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
